@@ -1,0 +1,18 @@
+SNOW DUEL, UPDATE 3
+
+New in the bot:
+  /fortune   a kind New Year fortune, new every day, with a Share button
+  /snowball  throws a snowball into a chat; everyone taps "Throw it back" and the message shows the rally
+  /stats     now shows who pressed Start, who played at least once, last 30 days and who blocked the bot
+
+Upload (4 files, your game page index.html stays as it is):
+1. Open your GitHub repo snow-duel-game, tap "Add file" > "Upload files".
+2. Drop in: index.js, texts.js, users.js, fun.js (fun.js is new).
+   If a file downloads as .txt, rename it back to .js first.
+3. Tap "Commit changes".
+4. On Render, open snow-duel-game > "Manual Deploy" > "Deploy latest commit". Wait for "Live".
+
+Try it:
+- Send /fortune to @SnowDuel_bot.
+- In any chat, type @SnowDuel_bot and pick "Throw a snowball into this chat".
+- Send /stats to see the new numbers.
